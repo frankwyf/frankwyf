@@ -2,13 +2,13 @@
 
 “Frank” is an informal English name.
 
-**Software Engineer** · Backend Systems · Data Engineering · Applied AI
+**Software Engineer** · Backend Systems · Data Engineering · Platform · Applied AI
 
 I build and improve enterprise software and data workflows, with a focus on reliable integrations, data validation, testing, and practical problem-solving. I am growing toward Applied AI Engineering from a software and data foundation.
 
 Python · SQL · C#/.NET · Java · AWS
 
-📍 Based in Shanghai, China · Open to relocation
+📍 Based in Shanghai, China · Open to international opportunities and relocation
 
 [Portfolio](https://frankwyf.github.io/) · [LinkedIn](https://www.linkedin.com/in/yifan-wang-862b89390)
 
@@ -17,10 +17,10 @@ Python · SQL · C#/.NET · Java · AWS
 ### DENTSU SOKEN SHANGHAI · Software Engineer
 **July 2024 – Present**
 
-- For an industrial NX workflow, owned solution design, implementation, testing, documentation, and handoff, with partial maintenance after delivery. Onsite customer communication was handled by colleagues.
+- For an industrial NX plugin, owned solution design, implementation, testing, documentation, and handoff, with partial maintenance after delivery. Onsite customer communication was handled by colleagues.
 - Built Python/SQL data import and validation steps for BOM workflows in an Azure environment.
 - Contributed to a professional B2B credit-risk modeling POC through data preparation, model construction, and validation. The team handled later production integration; I coordinated my assigned component.
-- Used coding agents to assist with scoped issue investigation and targeted fixes, then reviewed changes and validated them locally. Engineering judgment and final checks remained human-led.
+- Supported QA and test design for an enterprise Java application in the Japanese manufacturing sector. Collaborated with coding agents on targeted issue investigation and fixes, then reviewed selected changes and verified them locally.
 
 ## Engineering Focus
 
@@ -37,6 +37,8 @@ Python · SQL · C#/.NET · Java · AWS
 - **[Heat Simulation & Optimization](https://github.com/frankwyf/heat_simulation)** — numerical heat-transfer simulation with reproducible GA/PSO/SA comparisons, structured reports, and tests.
 
 ## Portfolio Case Studies · Private Source · Synthetic Data
+
+Both are independent personal projects built with synthetic data.
 
 - **[AI Revenue & Credit Operations](https://frankwyf.github.io/projects/ai-revenue-credit-operations/)** — personal portfolio case study exploring deterministic financial logic, tenant-scoped retrieval, bounded tools, evaluation, and human review.
 - **[OpenScorecard](https://frankwyf.github.io/projects/openscorecard/)** — personal portfolio lab for explainable B2B credit-risk modeling, time-separated validation, leakage checks, and model governance.
